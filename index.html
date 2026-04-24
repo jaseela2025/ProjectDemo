@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Slabo+27px&family=Splash&display=swap" rel="stylesheet">
+
+    
+    <style>
+    .navbar-light .navbar-nav .nav-link {
+      background-color: #848482;
+      color:white !important;
+      font-size: 22px;
+      font-family:Arial, Helvetica, sans-serif;
+      
+    }
+   .navbar-light .navbar-brand{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-optical-sizing: auto;
+  font-size:40px;
+  font-style: normal;
+  }
+  </style>
+
+   </head>
+<body>
+
+  <!-- top bar  -->
+      <div class="container-fluid p-2 sticky-top" style="background-color: #848482;color:white;font-family: Arial,sans-serif;">
+      <div class="row">
+        <div class="col-4">
+        <span><i class="fa-solid fa-location-dot me-2"></i>Stores</span>
+        </div>
+        <div class="col-4">
+        <span>Free standard shipping over INR 9,590.00 </span>
+        </div>
+        <div class="col-4">
+        <span class="me-5 ms-5">Cryzzals Club</span>   
+        <span class="me-5 ms-5"><i class="fa-regular fa-user me-2"></i>Login</span> 
+        <span class="ms-4"><i class="fa-regular fa-heart"></i></span>
+        </div>
+      </div>
+    </div>
+  
+     <!-- navigation bar -->
+     <nav class="navbar navbar-expand-lg navbar-light text-primary sticky-top" style="background-color: #848482;">
+     <div class="container-fluid">
+      <a class="navbar-brand text-light" style="font-family: 'Courier New', Courier, monospace;font-weight: bolder;font-size: larger;" href="#"><h1>CRYZZALS</h1></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse ms-auto text-primary" id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 ms-auto mb-lg-0 text-primary" style="background-color:#848482;">
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            New In
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Discover All</a></li>
+            <li><a class="dropdown-item" href="#">Jewellery</a></li>
+            <li><a class="dropdown-item" href="#">Watches</a></li>
+            <li><a class="dropdown-item" href="#">Accessories</a></li>
+            <li><a class="dropdown-item" href="#">Decorations</a></li>
+          </ul>
+         </li>
+
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Jewllery
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">All Jewellery</a></li>
+            <li><a class="dropdown-item" href="#">Necklace and Pendants</a></li>
+            <li><a class="dropdown-item" href="#">Bracelets</a></li>
+            <li><a class="dropdown-item" href="#">Earring</a></li>
+            <li><a class="dropdown-item" href="#">Charms amd Crriers</a></li>
+          </ul>
+         </li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Watches
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">All Watches</a></li>
+            <li><a class="dropdown-item" href="#">Women's watches</a></li>
+            <li><a class="dropdown-item" href="#">Men's watches</a></li>
+            <li><a class="dropdown-item" href="#">Swiss made watches</a></li>
+            <li><a class="dropdown-item" href="#">watch straps</a></li>
+          </ul>
+         </li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Accessories
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">All Accessories</a></li>
+            <li><a class="dropdown-item" href="#">Pens</a></li>
+            <li><a class="dropdown-item" href="#">Smartphone Cases</a></li>
+            <li><a class="dropdown-item" href="#">Tech Accessories</a></li>
+            <li><a class="dropdown-item" href="#">Key Rings </a></li>
+            <li><a class="dropdown-item" href="#">Sunglasses</a></li>
+          </ul>
+         </li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Gifts
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Gift Ideas</a></li>
+            <li><a class="dropdown-item" href="#">Recipients</a></li>
+            <li><a class="dropdown-item" href="#">Occasions</a></li>
+          </ul>
+         </li>
+          <li class="nav-item">
+            <a class="nav-link" href="">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+    
+     <!-- carousel body part -->
+
+     <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active text-dark fs-3">
+      <img src="c1.avif" class="d-block w-100" alt="..." height="500px">
+      <div class="carousel-caption d-none d-md-block text-dark d-flex justify-left">
+       <h1 style="text-align: left;font-family: 'Courier New', Courier, monospace;font-weight: bolder;">Gift Joy this Mother's <br>Day</h1>
+        <p style="text-align: left;font-family: 'Courier New', Courier, monospace;">Celebrate her with light-filled tokens of love</p>
+        <button class="btn btn-outline-light rounded-pill mt-2 bg-dark me-3 px-4">Shop Now</button>
+        <button class="btn btn-outline-light rounded-pill mt-2 bg-dark px-3">Discover More</button>
+      </div>
+    </div>
+    <div class="carousel-item text-dark fs-3">
+      <!-- <video src="c22.avif" height="500px" width="100%">play</video> -->
+      <img src="c2slide.png" class="d-block w-100" alt="..." height="500px">
+      <div class="carousel-caption d-none d-md-block text-dark">
+        <h1 style="text-align: left;font-family: 'Courier New', Courier, monospace;font-weight: bolder;">Ariana Grande X <br>Cryzzals Capsule Collection</h1>
+        <!-- <p style="text-align: left;font-family: 'Courier New', Courier, monospace;">Celebrate her with light-filled tokens of love</p> -->
+        <button class="btn btn-outline-light rounded-pill mt-2 bg-dark me-3 px-4">Shop Now</button>
+        <button class="btn btn-outline-light rounded-pill mt-2 bg-dark px-3">Discover More</button>
+      </div>
+    </div>
+    
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- messaage -->
+
+<div class="container-fluid p-5" heigh="200px" style="background-color: beige;font-family: 'Courier New', Courier, monospace;font-weight: bolder;">
+  <h1 class="mt-3 mb-3"style="text-align: center;font-weight: bold;">Masters of light Since 1895</h1>
+  <p class="mt-3 mb-3 text-center">Since 1895, founder Daniel Swarovski’s passion for innovation and design, 
+    and mastery of crystal cutting has defined Swarovski as the leading jewelry and
+     accessories brand.</p>
+</div>
+
+
+
+<!-- category -->
+ <h1 style="text-align: center; font-family: 'Courier New', Courier, monospace "class="mt-5 fw-bold ">Shop By Category</h1>
+<div class="container-fluid mt-4 shadow p-5">
+    
+    <div class="row mx-auto">
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat1.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">Mother's Day Gifts</h5>
+                      </div>
+        </div>
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat2.avif" class="card-img-top"  height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">Earrings</h5>
+           
+          </div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat3.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">Bracelets</h5>
+           </div>
+        </div>
+
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat4.avif" class="card-img-top" height="250px" alt="..."></a>
+                    <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">New In</h5>
+            </div>
+        </div>
+
+      </div>
+
+
+    </div>
+
+
+    <div class="row mx-auto">
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat5.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">Decorations</h5>
+                      </div>
+        </div>
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat6.avif" class="card-img-top"  height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">Necklace</h5>
+           
+          </div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat7.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">Rings</h5>
+           </div>
+        </div>
+
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="cat8.avif" class="card-img-top" height="250px" alt="..."></a>
+                    <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <h5 class="card-title">Watches</h5>
+            </div>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+  <!-- items     -->
+<div class="container-fluid mt-5 shadow p-5" style="background-color: rgb(244, 244, 225);">
+  <h1 style="text-align: center; font-family: 'Courier New', Courier, monospace "class="mt-1 mb-5 fw-bold">
+    Make Her Day</h1>
+  
+    
+    <div class="row mx-auto">
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="item1.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <p><b>Matrix Tennis necklace</b> <br>Round cut, Blue..<br> ₹ 26,000.00
+</p>           
+                      </div>
+        </div>
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="item2.avif" class="card-img-top"  height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+                 <p><b>Matrix Drop Earring </b><br>Gradiant of Round Cuts..<br> ₹ 24,000.00
+</p>             
+          </div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="item3.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <p><b>Gema necklace</b> <br>Mixed cuts,Multi..<br> ₹ 24,000.00
+</p>        
+           </div>
+        </div>
+
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="item4.avif" class="card-img-top" height="250px" alt="..."></a>
+                    <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+           <p><b>Gema Bracelets</b> <br>Mixed cuts,Multi..<br> ₹ 23,000.00
+</p>        
+            </div>
+        </div>
+
+      </div>
+
+
+    </div>
+   
+   <!-- charm -->
+
+
+
+   <h1 style="text-align: center; font-family: 'Courier New', Courier, monospace "class="mt-5 mb-5 fw-bold">
+    Charm</h1>
+  
+    
+    <div class="row mx-auto">
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="charm1.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <p><b>Idyllia charm</b> <br>Clover, Green..<br> ₹ 6,990.00
+</p>           
+                      </div>
+        </div>
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="charm2.avif" class="card-img-top"  height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+                 <p><b>Idyllia charm </b><br>MIxed cuts,Bee..<br> ₹ 6,990.00
+</p>             
+          </div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="charm3.avif" class="card-img-top" height="250px" alt="..."></a>
+          <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+            <p><b>Idyllia charm</b> <br>Mixed cuts,Ladybug..<br> ₹ 6,990,.00
+</p>        
+           </div>
+        </div>
+
+      </div>
+      <div class="col-3">
+        <div class="card" style="width: 18rem;">
+          <a href=""><img src="charm4.avif" class="card-img-top" height="250px" alt="..."></a>
+                    <div style="text-align: center; font-family: 'Courier New', Courier, monospace " class="card-body mx-auto text-center">
+           <p><b>Idyllia charm</b> <br>Mixed cuts,Teddy..<br> ₹ 8,190.00
+</p>        
+            </div>
+        </div>
+
+      </div>
+
+
+    </div>
+   
+  
+
+
+</div>
+
+<!-- horizontal card -->
+
+<div class="card mb-3 " style="max-width: 100%;" >
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="mem.avif" class="img-fluid rounded-start" alt="..." width="1000px" height="1000px">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body p-5 " style="text-align: center; font-family: 'Courier New', Courier, monospace ">
+        <h2 class="card-title mb-3"><b>Make It Memorable</b></h2>
+        <h5><b>Cryzzals Created Diamonds</b></h5>
+        <p class="card-text mt-3 lh-5" style="text-align: center; font-family: 'Courier New', Courier, monospace ">
+
+Gift your mom a piece of light-filled luxury with Cryzzals Created Diamonds fine jewelry collections that marry tradition and trends with distinctive designs. A brilliant choice for Mother’s Day, precision cut laboratory grown diamonds are 100% identical to mined diamonds in every way but origin.
+<br><a href="">Shop now</a>
+<br><a href="" >Gift Finder</a></p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+  </div>  
+
+  <!-- world of crystal -->
+  
+  <div class="container mt-4 shadow p-5" style="text-align: center; font-family: 'Courier New', Courier, monospace ">
+    <h3 style="text-align: center; font-family: 'Courier New', Courier, monospace "class="mt-5 mb-5 fw-bold">WORLD OF CRYSTALS</h3>
+      <p>Illuminating the many facets of crystals from heritage to lifestyle and beyond.</p>
+      <p ><a calss="mb-5" href="">Explore all</a></p>
+    <div class="row mx-auto mt-4">
+      <div class="col-4">
+        <div class="card" style="width: 22rem;">
+          <img src="world1.avif" class="card-img-top" height="500px" alt="...">
+          <div class="card-body mx-auto text-center">
+            <h5 class="card-title"><b>Birthstones by Month</b></h5>
+            <p class="card-text mb-5" style="text-align: justify;">
+              Find you shade with our complete birthstones chart,a playground of possibilities
+              that inspires self-expression .
+            </p>
+            <a href="#" class="text-dark">Discover More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-4">
+        <div class="card" style="width: 22rem;">
+          <img src="world2.avif" class="card-img-top"  height="500px" alt="...">
+          <div class="card-body mx-auto text-center">
+            <h5 class="card-title"><b>Disney Beauty and the Beast</b> </h5>
+            <p class="card-text" style="text-align: justify;">
+              Discover Swarovski's reimagined characters from Disney's Beauty and the Beast, featuring Belle and the iconic Enchanted Rose.
+
+            </p>
+            <a href="#" class="text-dark">Discover More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-4">
+        <div class="card" style="width: 22rem;">
+          <img src="world3.avif" class="card-img-top" height="500px" alt="...">
+          <div class="card-body mx-auto text-center">
+            <h5 class="card-title"><b>Cryzzals Created Diamonds</b></h5>
+            <p class="card-text mb-4" style="text-align: justify;">
+              Explore the Swarovski Created Diamond collection, where lab grown diamonds mirror their natural counterparts, offering a future of brilliant wonder.
+
+            </p>
+            <a href="#" class="text-dark ">Discover More</a>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- footer1 -->
+ <div class="container-fluid pb-5" style="background-color: beige;text-align: center; font-family: 'Courier New', Courier, monospace">
+  <h2 style="text-align: center; font-family: 'Courier New', Courier, monospace" class="mt-5 pt-5 mb-5 fw-bold">
+    Cryzzals Services</h2>
+
+ <div class="row">
+   <div class="col-3 text-center ">
+     
+      <i class="fa-sharp fa-solid fa-comment"></i><br>
+     <b>CUSTOMER SERVICE LIVE CHAT</b>
+  <br><br>Need help?
+  <br>Speak to our Customer Service team...
+   </div>
+   <div class="col-3">
+  <i class="fa-solid fa-calendar"></i><br>
+<b>BOOK AN APPOINTMENT IN STORES</b>
+<br><br>Book an appointment with our Crystal Experts in your local store.
+   </div>
+   <div class="col-3">
+    <i class="fa-solid fa-headset"></i><br>
+  <b> CUSTOMER SERVICE</b> <br><br>
+   Explore answers to our FAQ
+   </div>
+   <div class="col-3">
+    <i class="fa-solid fa-gift"></i><br>
+     <b>GIFT SERVICES</b><br><br>
+     Add a personalized touch
+   </div>
+
+  </div>
+
+
+
+ </div>
+
+ <!-- footer2  -->
+ 
+ <div class="card" style="max-width: 100% ;background-color:rgba(56, 163, 234, 0.669);">
+  <div class="row g-0">
+    
+    <div class="col-md-8">
+      <div class="card-body " style="text-align: center; font-family: 'Courier New', Courier, monospace" >
+        <h2 class="card-title mt-5 mb-5">Sign up and get 10% off*</h2>
+        <p class="card-text">
+Be first to receive updates on new collections, 
+style inspiration, gift ideas and exclusive access. 
+Sign up to the Cryzzals Club today and receive 10% off* on your next online purchase 
+(full-price items only). *Terms and conditions apply
+</p>
+        <button class="btn bg-dark text-light border border-1 border-light px-5"><b>Join The Club</b></button>
+        <!-- <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p> -->
+      </div>
+    </div>
+    <div class="col-md-4">
+      <img src="foot.avif" class="img-fluid rounded-start" alt="..." width="500px" >
+    </div>
+  </div>
+</div>
+  
+<!-- footer -->
+
+<div class="container-fluid bg-dark text-light px-3" style="font-family: 'Courier New', Courier, monospace">
+ <div class="row mb-5">
+    <div class="col-3 pl-5">
+      <h5 class="mt-3 mb-3 text-center"> CUSTOMER SERVICE & FAQ</h5>
+      <ul type="none">
+        <li>Customer Service Overview</li>
+          <li>Order Status</li>
+          <li>Gift Card Balance</li>
+          <li>Shipping</li>
+          <li>Returns & Exchange</li>
+          <li>Contact Us</li>
+          <li>Size Guide</li>
+          <li>Store Finder</li>
+          <li>Book an Appointment</li>
+       </ul>
+    </div>
+    <div class="col-3">
+      <h5 class="mt-3 mb-3 text-center"> MEMBERSHIP</h5>
+      <ul type="none">
+        <li>Register</li>
+          <li>Cryzzals Club</li>
+          <li>Cryzzals Society </li>
+          </ul>
+
+    </div>
+    <div class="col-3">
+     <h5 class="mt-3 mb-3 text-center"> ABOUT US</h5>
+      <ul type="none">
+        <li>About Cryzzals</li>
+          <li>Jobs & career</li>
+          <li>Alumni Community</li>
+          <li>For Professional</li>
+          <li>Sitemap</li>
+          <li>Cryzzals created Diamonds</li>
+          <li>Code of conduct and policies</li>
+          
+       </ul>
+    </div>
+    <div class="col-3">
+        <h5 class="mt-3 mb-3 text-center"> LEGAL</h5>
+      <ul type="none">
+        <li>Terms of Use</li>
+          <li>Terms and condition</li>
+          <li>Privacy Policy</li>
+          <li>Cookie Consent</li>
+          <li>Imprit</li>
+          <li>REACH information</li>
+          <li>Data protection Consent Statement</li>
+          
+       </ul>
+     </div>
+   
+   
+ 
+</div> 
+
+<div class="row" style="font-family: 'Courier New', Courier, monospace">
+      <div class="col-4">
+       <p> <i class="fa-solid fa-globe ms-5"></i><span class="mx-5">India</span>
+        <span>English</span></p>
+      <p class="justify-center p-5">Copyright © 2026 Cryzzals. All rights reserved.
+    Cryzzals logo are registered and trademarks of Cryzzals AG.</p>
+
+
+
+   </div>
+
+    <div class="col-4 fs-3 ">
+          <h1>CRYZZALS</h1>
+   </div>
+ <div class="col-4"> 
+  <i class="fa-brands fa-facebook"></i>
+  <i class="fa-brands fa-instagram"></i>
+  <i class="fa-brands fa-x-twitter"></i>
+  <i class="fa-brands fa-square-youtube"></i>
+  <i class="fa-brands fa-pinterest"></i>
+  <i class="fa-brands fa-tiktok"></i>     
+  
+   </div>
+
+
+   </div>
+
+
+
+
+  </div>
+
+</body>
+
+</html>
